@@ -1,0 +1,16 @@
+table,column,type,description,example/rule
+customers,customer_id,string (PK),Unique identifier assigned to each registered customer,"C0001 (Regex: ^C\d{4}$, unique, not null)"
+customers,age,integer,Age of the customer in years,34 (Valid range: 18 to 100)
+customers,city,string,Primary city of residence of the customer,"Mumbai (Allowed: Mumbai, Delhi, Bengaluru, Hyderabad, Pune, Chennai)"
+customers,loyalty_tier,string,Customer membership reward tier,"Gold (Title-case, trimmed; Regular, Silver, Gold)"
+products,product_id,string (PK),Unique identifier assigned to each catalog product,"P001 (Regex: ^P\d{3}$, unique, not null)"
+products,product_name,string,Retail name and pack size of the product,Whole Milk 1L (Non-empty string)
+products,category,string,Product department or merchandise category,"Dairy (Title-case; e.g., Dairy, Bakery, Snacks, Staples)"
+products,unit_price_inr,float,Standard retail unit price in Indian Rupees (INR),65.0 (Strictly > 0.0)
+transactions,transaction_id,string (PK),Unique receipt/basket identifier used for Apriori mining,"T00001 (Regex: ^T\d{5}$, unique, not null)"
+transactions,customer_id,string (FK),Foreign key referencing customers.customer_id,C0103 (Must exist in cleaned customers.customer_id)
+transactions,transaction_date,date,Calendar date when the purchase occurred,"2025-05-14 (Format: YYYY-MM-DD, valid calendar date)"
+transactions,payment_method,string,Mode of payment used at checkout,"UPI (Standardized uppercase/title: UPI, Card, Cash)"
+transactions,product_ids,string (FK list),Pipe-separated list of product_id values in the basket,"P001|P002|P003 (Uppercase P###, all must exist in products)"
+transactions,quantities,string,Pipe-separated item quantities corresponding to product_ids,"1|2|1 (All integers > 0, count matches product_ids)"
+transactions,total_amount_inr,float,Total transaction bill value in INR,"213.0 (Strictly > 0.0, equals ∑price×qty)"
