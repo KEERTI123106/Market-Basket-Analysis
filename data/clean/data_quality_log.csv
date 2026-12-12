@@ -1,0 +1,17 @@
+issue,rule_applied,rows_affected
+Duplicate customer rows,Drop exact duplicate rows (keep first),1
+Missing customer city,Impute NaN city with 'Unknown',2
+Invalid customer age (<18 or >100),Replace outliers with median age (43),2
+Inconsistent loyalty_tier casing/whitespace,Strip whitespace and apply Title Case,165
+Duplicate product rows,Drop exact duplicate rows (keep first),1
+Missing product category,Impute NaN category with 'Uncategorized',0
+Inconsistent product category casing,Strip whitespace and apply Title Case,1
+Invalid unit_price_inr (<= 0),Replace with median valid price (120.0),2
+Duplicate transaction rows,Drop exact duplicate rows (keep first),1
+Missing or orphan customer_id FK,Reassign invalid/missing customer_id to 'GUEST',2
+Invalid calendar transaction_date,Coerce dates and fill invalid with mode (2026-02-04),1
+Inconsistent payment_method casing/whitespace,Strip whitespace and standardize to UPI/Card/Cash,398
+Lowercase product_id inside basket,Uppercase all product_ids in pipe-delimited string,1
+Non-existent product_id in basket,Filter out unknown product IDs not in products table,1
+Negative item quantity in basket,Convert negative quantities to positive absolute values,1
+Negative or mismatched total_amount_inr,Recalculate total_amount_inr from cleaned items and prices,34

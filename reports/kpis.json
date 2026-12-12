@@ -1,0 +1,9 @@
+{
+    "total_revenue_inr": 547752.0,
+    "total_transactions": 1000,
+    "average_order_value_inr": 547.75,
+    "average_basket_size_items": 2.06,
+    "single_item_basket_rate_pct": 35.1,
+    "top_product_pair": "P003 + P004",
+    "top_product_pair_transactions": 103
+}

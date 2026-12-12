@@ -1,0 +1,6 @@
+test_case,status,details
+No duplicate primary keys,PASS,"Duplicates found: customers=0, products=0, transactions=0"
+No missing required fields,PASS,Total NaN cells across all 3 cleaned tables = 0
+"Valid value ranges (age, price, total)",PASS,"age_ok=True, price_ok=True, total_ok=True"
+Python total revenue equals SQL total revenue,PASS,"Python=547752.0, SQL=547752.0"
+Referential integrity (fact matches dimensions),PASS,"Orphan customers=0, orphan products=0"

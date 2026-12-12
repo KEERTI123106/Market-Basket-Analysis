@@ -1,32 +1,31 @@
 product_id,product_name,category,unit_price_inr
-P001,Whole Milk 1L,Dairy,65.0
+P001,Whole Milk 1L,Dairy,62.0
 P002,Brown Bread,Bakery,45.0
-P003,Salted Butter 100g,Dairy,58.0
-P004,Farm Eggs (6 pcs),,54.0
-P005,Assam Tea 250g,beverages,140.0
-P006,Marie Biscuits,Snacks,30.0
-P007,Instant Coffee 100g,Beverages,220.0
-P008,Sugar 1kg,Staples,48.0
-P009,Basmati Rice 5kg,Staples,-110.0
-P010,Toor Dal 1kg,Staples,165.0
-P011,Sunflower Oil 1L,Staples,135.0
-P012,Turmeric Powder 200g,Spices,60.0
-P013,Red Chilli Powder 200g,Spices,75.0
-P014,Potato Chips,Snacks,20.0
-P015,Cola Drink 750ml,Beverages,40.0
-P016,Paneer 200g,Dairy,0.0
-P017,Curd 400g,Dairy,35.0
-P018,Atta Whole Wheat 5kg,Staples,240.0
-P019,Tomato Ketchup 500g,Condiments,110.0
-P020,Instant Noodles,Snacks,15.0
-P021,Bath Soap (Pack of 3),Personal Care,120.0
-P022,Toothpaste 150g,Personal Care,95.0
-P023,Shampoo 180ml,Personal Care,160.0
-P024,Detergent Powder 1kg,Household,130.0
-P025,Dishwash Liquid 500ml,Household,105.0
-P026,Bananas (1 Dozen),Produce,60.0
-P027,Apples 1kg,Produce,180.0
-P028,Onions 1kg,Produce,40.0
-P029,Tomatoes 1kg,Produce,35.0
-P030,Dark Chocolate Bar,Snacks,110.0
-P001,Whole Milk 1L,Dairy,65.0
+P003,Assam Tea 250g,Beverages,140.0
+P004,Marie Biscuits,Snacks,35.0
+P005,Basmati Rice 5kg,Staples,520.0
+P006,Toor Dal 1kg,Staples,165.0
+P007,Sunflower Oil 1L,Staples,135.0
+P008,Paneer 200g,Dairy,120.0
+P009,Curd 400g,Dairy,40.0
+P010,Butter 100g,Dairy,56.0
+P011,Eggs Pack of 6,Dairy,54.0
+P012,Filter Coffee 200g,Beverages,185.0
+P013,Orange Juice 1L,Beverages,110.0
+P014,Potato Chips,Snacks,30.0
+P015,Roasted Almonds 200g,Snacks,120.0
+P016,Atta Wheat Flour 5kg,Staples,245.0
+P017,Sugar 1kg,Staples,48.0
+P018,Iodized Salt 1kg,Staples,28.0
+P019,Tomato Ketchup 500g,Condiments,95.0
+P020,Mixed Fruit Jam 500g,Condiments,130.0
+P021,Instant Noodles 4-Pack,Snacks,60.0
+P022,Oats 1kg,Breakfast,175.0
+P023,Corn Flakes 475g,Breakfast,160.0
+P024,Honey 250g,Breakfast,125.0
+P025,Dishwash Gel 750ml,Household,155.0
+P026,Laundry Detergent 1kg,Household,210.0
+P027,Bath Soap 3-Pack,Personal Care,115.0
+P028,Toothpaste 150g,Personal Care,85.0
+P029,Shampoo 340ml,Personal Care,230.0
+P030,Green Tea 25 Bags,Beverages,150.0

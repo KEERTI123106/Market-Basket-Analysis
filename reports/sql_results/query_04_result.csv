@@ -1,0 +1,4 @@
+basket_segment,transaction_count,avg_basket_value_inr
+Medium Basket (2-3 Items),575,620.22
+Single-Item Basket,351,297.65
+Large Bundle Basket (4+ Items),74,1170.93

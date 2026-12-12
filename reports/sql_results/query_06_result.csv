@@ -1,0 +1,10 @@
+loyalty_tier,payment_method,transactions,revenue_inr
+Gold,Card,145,78781.0
+Gold,UPI,127,72120.0
+Gold,Cash,62,43163.0
+Regular,UPI,140,79598.0
+Regular,Card,151,76140.0
+Regular,Cash,87,44670.0
+Silver,UPI,109,64111.0
+Silver,Card,115,58406.0
+Silver,Cash,64,30763.0

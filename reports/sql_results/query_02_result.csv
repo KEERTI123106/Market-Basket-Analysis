@@ -1,0 +1,8 @@
+city,active_customers,total_transactions,city_revenue_inr
+Chennai,57,198,119142.0
+Delhi,53,183,101150.0
+Mumbai,53,183,99929.0
+Hyderabad,46,157,89822.0
+Pune,44,161,82125.0
+Bengaluru,32,108,51094.0
+Unknown,3,10,4490.0

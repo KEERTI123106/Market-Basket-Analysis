@@ -1,0 +1,302 @@
+customer_id,age,city,loyalty_tier
+C0001,23,Bengaluru, regular 
+C0002,56,Pune,GOLD
+C0003,51,Mumbai,GOLD
+C0004,40,Chennai,Regular
+C0005,40,Hyderabad,GOLD
+C0006,61,, regular 
+C0007,23,Delhi,Silver
+C0008,53,Hyderabad, regular 
+C0009,28,Delhi,silver
+C0010,23,Mumbai,silver
+C0011,44,Hyderabad,silver
+C0012,66,Pune,Gold
+C0013,55,,GOLD
+C0014,56,Delhi,Gold
+C0015,54,Delhi,GOLD
+C0016,57,Hyderabad, regular 
+C0017,44,Pune,Silver
+C0018,25,Pune,Silver
+C0019,60,Chennai,Regular
+C0020,41,Pune,Regular
+C0021,-5,Delhi,Gold
+C0022,37,Mumbai,Gold
+C0023,27,Hyderabad,Regular
+C0024,64,Chennai,Gold
+C0025,57,Chennai, regular 
+C0026,150,Delhi,Silver
+C0027,38,Delhi,Gold
+C0028,59,Mumbai,Gold
+C0029,45,Mumbai, regular 
+C0030,40,Hyderabad,Gold
+C0031,41,Hyderabad,GOLD
+C0032,30,Bengaluru,Silver
+C0033,23,Delhi,Gold
+C0034,46,Pune,Gold
+C0035,62,Bengaluru,Silver
+C0036,22,Pune,GOLD
+C0037,61,Chennai,Silver
+C0038,59,Delhi,Silver
+C0039,32,Delhi,GOLD
+C0040,49,Chennai,silver
+C0041,27,Hyderabad,GOLD
+C0042,56,Delhi,silver
+C0043,53,Hyderabad,silver
+C0044,36,Hyderabad,Gold
+C0045,22,Chennai,GOLD
+C0046,66,Delhi,Silver
+C0047,40,Chennai,Gold
+C0048,62,Chennai, regular 
+C0049,52,Delhi,silver
+C0050,57,Mumbai,silver
+C0051,56,Hyderabad,Gold
+C0052,28,Mumbai, regular 
+C0053,36,Delhi,Silver
+C0054,41,Bengaluru,GOLD
+C0055,43,Chennai, regular 
+C0056,21,Chennai, regular 
+C0057,45,Mumbai,GOLD
+C0058,26,Chennai, regular 
+C0059,55,Mumbai,Regular
+C0060,52,Pune,Silver
+C0061,64,Chennai,Silver
+C0062,55,Chennai,GOLD
+C0063,36,Delhi,Regular
+C0064,66,Chennai,Silver
+C0065,39,Mumbai, regular 
+C0066,34,Hyderabad,GOLD
+C0067,63,Bengaluru, regular 
+C0068,37,Delhi,silver
+C0069,22,Mumbai,silver
+C0070,42,Pune,Regular
+C0071,57,Bengaluru,silver
+C0072,28,Hyderabad, regular 
+C0073,41,Bengaluru, regular 
+C0074,25,Bengaluru,Regular
+C0075,52,Chennai, regular 
+C0076,42,Mumbai,GOLD
+C0077,35,Pune, regular 
+C0078,30,Pune,Regular
+C0079,46,Bengaluru, regular 
+C0080,51,Delhi,silver
+C0081,65,Mumbai,GOLD
+C0082,40,Chennai,Regular
+C0083,26,Chennai,silver
+C0084,59,Delhi,silver
+C0085,49,Mumbai,Silver
+C0086,53,Mumbai,GOLD
+C0087,23,Mumbai,Gold
+C0088,34,Pune, regular 
+C0089,56,Chennai,Gold
+C0090,59,Mumbai,GOLD
+C0091,40,Pune,silver
+C0092,58,Delhi,GOLD
+C0093,60,Bengaluru,silver
+C0094,37,Hyderabad,silver
+C0095,63,Pune,Regular
+C0096,33,Chennai,Silver
+C0097,30,Mumbai,GOLD
+C0098,52,Delhi, regular 
+C0099,50,Delhi,Regular
+C0100,25,Delhi,Regular
+C0101,59,Chennai, regular 
+C0102,28,Pune, regular 
+C0103,58,Delhi,Silver
+C0104,19,Chennai,Silver
+C0105,58,Bengaluru,Regular
+C0106,57,Hyderabad, regular 
+C0107,57,Bengaluru,Regular
+C0108,51,Mumbai, regular 
+C0109,42,Chennai,Gold
+C0110,53,Mumbai,Gold
+C0111,32,Delhi,GOLD
+C0112,57,Delhi, regular 
+C0113,46,Delhi,GOLD
+C0114,41,Mumbai,GOLD
+C0115,43,Mumbai,silver
+C0116,46,Pune,GOLD
+C0117,20,Chennai, regular 
+C0118,25,Mumbai,Gold
+C0119,31,Delhi,Silver
+C0120,24,Hyderabad, regular 
+C0121,40,Chennai,Regular
+C0122,51,Pune,silver
+C0123,51,Pune,silver
+C0124,42,Hyderabad,Regular
+C0125,60,Bengaluru,GOLD
+C0126,46,Delhi,Regular
+C0127,22,Chennai,GOLD
+C0128,56,Pune,Regular
+C0129,47,Mumbai,Gold
+C0130,50,Pune, regular 
+C0131,46,Mumbai,GOLD
+C0132,46,Pune,Gold
+C0133,23,Pune,silver
+C0134,46,Mumbai,GOLD
+C0135,57,Bengaluru,Silver
+C0136,33,Mumbai,GOLD
+C0137,48,Hyderabad,GOLD
+C0138,20,Chennai,Gold
+C0139,36,Mumbai,GOLD
+C0140,40,Bengaluru,silver
+C0141,67,Chennai,GOLD
+C0142,29,Delhi,GOLD
+C0143,32,Mumbai, regular 
+C0144,39,Bengaluru,Silver
+C0145,67,Hyderabad,GOLD
+C0146,60,Hyderabad,Gold
+C0147,20,Delhi, regular 
+C0148,30,Chennai,Silver
+C0149,59,Hyderabad,Silver
+C0150,21,Delhi,Regular
+C0151,60,Chennai,silver
+C0152,32,Chennai,Regular
+C0153,63,Bengaluru,Regular
+C0154,33,Mumbai,silver
+C0155,40,Hyderabad, regular 
+C0156,51,Hyderabad,Gold
+C0157,25,Mumbai,GOLD
+C0158,46,Hyderabad,Gold
+C0159,43,Chennai,Regular
+C0160,57,Mumbai,GOLD
+C0161,67,Pune,Silver
+C0162,51,Mumbai, regular 
+C0163,39,Pune,silver
+C0164,38,Bengaluru,silver
+C0165,39,Mumbai,Gold
+C0166,58,Chennai,GOLD
+C0167,34,Mumbai, regular 
+C0168,27,Hyderabad,Gold
+C0169,35,Delhi,Regular
+C0170,20,Chennai,Gold
+C0171,24,Pune, regular 
+C0172,23,Pune,silver
+C0173,56,Bengaluru,Regular
+C0174,54,Bengaluru,GOLD
+C0175,53,Hyderabad,silver
+C0176,41,Pune,silver
+C0177,54,Chennai,Gold
+C0178,26,Mumbai,Regular
+C0179,63,Hyderabad,Silver
+C0180,43,Mumbai,silver
+C0181,64,Delhi,silver
+C0182,26,Pune, regular 
+C0183,43,Delhi,Regular
+C0184,53,Pune,Regular
+C0185,43,Bengaluru,Gold
+C0186,40,Delhi, regular 
+C0187,27,Bengaluru,Regular
+C0188,37,Hyderabad,GOLD
+C0189,30,Pune, regular 
+C0190,33,Hyderabad,Regular
+C0191,52,Chennai,Regular
+C0192,49,Chennai,Gold
+C0193,48,Pune,GOLD
+C0194,36,Hyderabad,GOLD
+C0195,66,Delhi,Gold
+C0196,23,Bengaluru,Silver
+C0197,35,Mumbai,silver
+C0198,24,Bengaluru,Gold
+C0199,35,Chennai,Silver
+C0200,66,Bengaluru,Gold
+C0201,36,Mumbai,Regular
+C0202,63,Hyderabad,Silver
+C0203,43,Chennai, regular 
+C0204,53,Chennai,silver
+C0205,41,Delhi,GOLD
+C0206,32,Bengaluru,GOLD
+C0207,56,Hyderabad, regular 
+C0208,66,Delhi,Regular
+C0209,31,Delhi,Gold
+C0210,57,Delhi,silver
+C0211,31,Chennai,Regular
+C0212,54,Pune,silver
+C0213,57,Chennai,GOLD
+C0214,41,Pune,Silver
+C0215,55,Chennai,GOLD
+C0216,32,Mumbai,silver
+C0217,22,Chennai,Regular
+C0218,23,Mumbai,Regular
+C0219,40,Bengaluru, regular 
+C0220,63,Hyderabad,silver
+C0221,25,Bengaluru,Regular
+C0222,41,Mumbai, regular 
+C0223,53,Delhi,Regular
+C0224,28,Pune, regular 
+C0225,54,Delhi, regular 
+C0226,33,Delhi,Regular
+C0227,58,Chennai,GOLD
+C0228,47,Mumbai,silver
+C0229,45,Chennai,silver
+C0230,27,Chennai,Regular
+C0231,41,Hyderabad,Silver
+C0232,60,Mumbai,Silver
+C0233,19,Mumbai,Gold
+C0234,56,Delhi,Regular
+C0235,43,Hyderabad,silver
+C0236,54,Mumbai,GOLD
+C0237,51,Bengaluru,GOLD
+C0238,40,Mumbai,Silver
+C0239,34,Hyderabad,Regular
+C0240,49,Mumbai,silver
+C0241,25,Pune,Silver
+C0242,47,Mumbai, regular 
+C0243,23,Delhi,silver
+C0244,50,Delhi,Regular
+C0245,49,Pune,Regular
+C0246,23,Mumbai,Regular
+C0247,56,Bengaluru,Regular
+C0248,39,Hyderabad,Regular
+C0249,57,Hyderabad,GOLD
+C0250,21,Pune, regular 
+C0251,27,Pune,silver
+C0252,43,Bengaluru,GOLD
+C0253,28,Pune,silver
+C0254,35,Delhi,Silver
+C0255,51,Chennai,Silver
+C0256,26,Hyderabad,silver
+C0257,52,Pune,Silver
+C0258,24,Chennai,Regular
+C0259,27,Pune,GOLD
+C0260,47,Chennai,GOLD
+C0261,57,Hyderabad,silver
+C0262,27,Mumbai,silver
+C0263,33,Bengaluru,Regular
+C0264,64,Delhi,GOLD
+C0265,67,Chennai,silver
+C0266,47,Delhi,GOLD
+C0267,40,Delhi,GOLD
+C0268,35,Delhi,silver
+C0269,49,Hyderabad,Gold
+C0270,47,Hyderabad,Regular
+C0271,33,Chennai,Gold
+C0272,20,Bengaluru,Silver
+C0273,26,Delhi,Regular
+C0274,65,Mumbai,Regular
+C0275,39,Mumbai,GOLD
+C0276,42,Bengaluru, regular 
+C0277,41,Chennai, regular 
+C0278,57,Hyderabad,GOLD
+C0279,22,Chennai, regular 
+C0280,23,Mumbai, regular 
+C0281,32,Mumbai,Regular
+C0282,42,Chennai,silver
+C0283,51,Mumbai,Gold
+C0284,43,Mumbai,Regular
+C0285,40,Bengaluru,GOLD
+C0286,64,Chennai,GOLD
+C0287,26,Pune,Regular
+C0288,47,Mumbai,Silver
+C0289,45,Chennai,Regular
+C0290,42,Chennai,Silver
+C0291,58,Pune,Regular
+C0292,32,Chennai,GOLD
+C0293,65,Delhi, regular 
+C0294,35,Chennai,silver
+C0295,45,Delhi,GOLD
+C0296,44,Pune, regular 
+C0297,60,Hyderabad, regular 
+C0298,40,Pune,Regular
+C0299,32,Hyderabad,Regular
+C0300,20,Hyderabad, regular 
+C0001,23,Bengaluru, regular 
