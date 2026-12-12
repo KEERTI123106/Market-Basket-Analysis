@@ -1,0 +1,32 @@
+product_id,product_name,category,unit_price_inr
+P001,Whole Milk 1L,Dairy,65.0
+P002,Brown Bread,Bakery,45.0
+P003,Salted Butter 100g,Dairy,58.0
+P004,Farm Eggs (6 pcs),,54.0
+P005,Assam Tea 250g,beverages,140.0
+P006,Marie Biscuits,Snacks,30.0
+P007,Instant Coffee 100g,Beverages,220.0
+P008,Sugar 1kg,Staples,48.0
+P009,Basmati Rice 5kg,Staples,-110.0
+P010,Toor Dal 1kg,Staples,165.0
+P011,Sunflower Oil 1L,Staples,135.0
+P012,Turmeric Powder 200g,Spices,60.0
+P013,Red Chilli Powder 200g,Spices,75.0
+P014,Potato Chips,Snacks,20.0
+P015,Cola Drink 750ml,Beverages,40.0
+P016,Paneer 200g,Dairy,0.0
+P017,Curd 400g,Dairy,35.0
+P018,Atta Whole Wheat 5kg,Staples,240.0
+P019,Tomato Ketchup 500g,Condiments,110.0
+P020,Instant Noodles,Snacks,15.0
+P021,Bath Soap (Pack of 3),Personal Care,120.0
+P022,Toothpaste 150g,Personal Care,95.0
+P023,Shampoo 180ml,Personal Care,160.0
+P024,Detergent Powder 1kg,Household,130.0
+P025,Dishwash Liquid 500ml,Household,105.0
+P026,Bananas (1 Dozen),Produce,60.0
+P027,Apples 1kg,Produce,180.0
+P028,Onions 1kg,Produce,40.0
+P029,Tomatoes 1kg,Produce,35.0
+P030,Dark Chocolate Bar,Snacks,110.0
+P001,Whole Milk 1L,Dairy,65.0
