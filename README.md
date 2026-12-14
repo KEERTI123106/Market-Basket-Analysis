@@ -1,4 +1,4 @@
-# Market Basket Analysis & Retail Cross-Sell Optimization
+# Market Basket Analysis (Retail & e-Commerce)
 
 <img width="702" height="723" alt="Dashboard Preview" src="https://github.com/user-attachments/assets/e2c85eee-57e4-4d6a-943c-c83e4c4b0c98" />
 
